@@ -1,6 +1,6 @@
-<!-- Animated header -->
+<!-- Animated game-style header (upload header.svg to the same repo) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ajay%20Hadiya&fontSize=52&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%26%20AI-Assisted%20Developer&descAlignY=58" alt="Header" />
+  <img src="header.svg" alt="Ajay Hadiya - Full Stack Developer" width="100%" />
 </p>
 
 <!-- Typing animation -->
@@ -112,7 +112,4 @@ A full-stack login system built with React, Node.js, Express and MongoDB.
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
 </p>
 
-<!-- Animated footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
-</p>
+<p align="center">⭐ Thanks for visiting my profile!</p>
